@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T11:52:45.432Z",
+  "updated": "2026-11-28T19:57:37.256Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 213
+    "fresh": 211
   },
   "ranking": [
     {
@@ -256,6 +256,46 @@
     {
       "category": "model",
       "lab": "OpenAI",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when resea",
+      "date": "2026-11-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwi",
+      "date": "2026-11-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their r",
+      "date": "2026-11-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader ",
+      "date": "2026-11-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
       "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
       "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent ",
       "date": "2026-11-28",
@@ -274,14 +314,24 @@
       "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
     },
     {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is al",
-      "date": "2026-11-27",
-      "importance": 5,
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "date": "2026-11-28",
+      "importance": 2,
       "tags": [],
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/"
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "date": "2026-11-28",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
     },
     {
       "category": "model",
@@ -344,16 +394,6 @@
       "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-      "summary": "SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring, Bloomberg reports, citing people familiar with the matter. The article SAP plans to cut at least 10,000 jobs as it pivots to AI appeared first on The Decoder.",
-      "date": "2026-11-27",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/"
-    },
-    {
       "category": "model",
       "lab": "AI",
       "title": "datasette-mcp 0.4",
@@ -372,16 +412,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/video-trainium3"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
-      "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He's also \"virtually certain\" tha",
-      "date": "2026-11-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/"
     },
     {
       "category": "product",
@@ -756,32 +786,12 @@
     {
       "category": "industry",
       "lab": "AI",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
       "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
       "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
       "date": "2026-11-24",
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
-    },
-    {
-      "category": "product",
-      "lab": "Meta",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
     },
     {
       "category": "model",
@@ -1442,16 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "“Trump was in bed with Jensen”: Critics balk at Huang’s wish to return to Nvidia",
-      "summary": "“I love our country”: Jensen Huang’s apology comes amid escalating Nvidia probes.",
-      "date": "2026-11-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia/"
     }
   ]
 }

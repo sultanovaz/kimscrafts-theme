@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T19:57:37.256Z",
+  "updated": "2026-11-29T02:01:47.220Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 211
+    "fresh": 210
   },
   "ranking": [
     {
@@ -312,6 +312,26 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-charts-pie 0.1a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I",
+      "date": "2026-11-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "date": "2026-11-28",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     },
     {
       "category": "industry",
@@ -772,16 +792,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
     },
     {
       "category": "industry",
@@ -1432,16 +1442,6 @@
       "importance": 4,
       "tags": [],
       "url": "https://openai.com/index/astra-law-6-2"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "summary": "<p><a href=\"https://lite.datasette.io/\">Datasette Lite</a> is my port of the <a href=\"https://datasette.io/\">Datasette</a> Python application to run directly in the browser using WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. I've released a complete rewrite of Datas",
-      "date": "2026-11-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/"
     },
     {
       "category": "model",

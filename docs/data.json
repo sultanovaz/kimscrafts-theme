@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:27:58.710Z",
+  "updated": "2026-11-30T02:41:50.361Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -265,6 +265,36 @@
     },
     {
       "category": "model",
+      "lab": "AI",
+      "title": "sqlite-utils 4.2.2",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p> <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqlite-utils</a>, featuring contributions from Sanidhya Saluja, Caldera,",
+      "date": "2026-11-29",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "date": "2026-11-29",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "date": "2026-11-29",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "category": "model",
       "lab": "Anthropic",
       "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
       "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with bio",
@@ -312,6 +342,16 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "summary": "<p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p> I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of Nov",
+      "date": "2026-11-29",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
     },
     {
       "category": "industry",
@@ -382,6 +422,16 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-charts 0.5a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p> <p>After some extensive prototyping, I added three new chart types to Datasette Charts:</p> <ul> <li><a href=\"https://charts.datasette.io/gallery",
+      "date": "2026-11-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
     },
     {
       "category": "model",
@@ -752,26 +802,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/"
-    },
-    {
-      "category": "benchmark",
-      "lab": "AI",
-      "title": "Even the best AI agents struggle with everyday life",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
-    },
-    {
-      "category": "product",
-      "lab": "Meta",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
     },
     {
       "category": "industry",
@@ -1335,16 +1365,6 @@
     },
     {
       "category": "industry",
-      "lab": "AI",
-      "title": "The PSF end-of-year fundraiser",
-      "summary": "<p><strong><a href=\"https://donate.python.org\">The PSF end-of-year fundraiser</a></strong></p> With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community.</p> <p>",
-      "date": "2026-11-18",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/"
-    },
-    {
-      "category": "industry",
       "lab": "OpenAI",
       "title": "The Silent Consensus",
       "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
@@ -1424,16 +1444,6 @@
       "url": "https://huggingface.co/blog/rumble-2-flash"
     },
     {
-      "category": "benchmark",
-      "lab": "Anthropic",
-      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-      "summary": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-2-astra-sol/\">GPT‑6.2 Astra and GPT‑6.2 Sol</a></strong></p> OpenAI:</p> <blockquote> <p>We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile mod",
-      "date": "2026-11-17",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "Astra for Law leads in legal intelligence",
@@ -1442,16 +1452,6 @@
       "importance": 4,
       "tags": [],
       "url": "https://openai.com/index/astra-law-6-2"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "External sandboxes for coding agents",
-      "summary": "<p><strong><a href=\"https://blog.primeradiant.com/external-sandboxes-for-coding-agents/\">External sandboxes for coding agents</a></strong></p> I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without ",
-      "date": "2026-11-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
     }
   ]
 }

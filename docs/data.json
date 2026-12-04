@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T04:10:49.314Z",
+  "updated": "2026-12-04T14:45:29.779Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 215
+    "fresh": 212
   },
   "ranking": [
     {
@@ -254,6 +254,66 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own ",
+      "date": "2026-12-04",
+      "importance": 5,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+    },
+    {
+      "category": "model",
+      "lab": "Alibaba",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0",
+      "date": "2026-12-04",
+      "importance": 4,
+      "tags": [],
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+    },
+    {
+      "category": "industry",
+      "lab": "Meta",
+      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detectio",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+    },
+    {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, bu",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -352,26 +412,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/"
-    },
-    {
-      "category": "model",
-      "lab": "Mistral",
-      "title": "Mistral AI applies language model architecture to vehicle crash physics",
-      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weig",
-      "date": "2026-12-03",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-      "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptogr",
-      "date": "2026-12-03",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/"
     },
     {
       "category": "industry",
@@ -555,16 +595,6 @@
     },
     {
       "category": "model",
-      "lab": "Anthropic",
-      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The ar",
-      "date": "2026-12-02",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/"
-    },
-    {
-      "category": "model",
       "lab": "AI",
       "title": "datasette 1.0a47",
       "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p> <p>Several neat new features in today's Datasette alpha:</p> <ul> <li>Incoming many-to-one rows are now represented on the table page in the same way as many-to",
@@ -582,26 +612,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-    },
-    {
-      "category": "benchmark",
-      "lab": "Google DeepMind",
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks f",
-      "date": "2026-12-02",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-      "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize ",
-      "date": "2026-12-02",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
     },
     {
       "category": "model",
@@ -712,16 +722,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
     },
     {
       "category": "industry",

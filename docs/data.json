@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T14:45:29.779Z",
+  "updated": "2026-12-04T22:29:03.760Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 212
+    "fresh": 213
   },
   "ranking": [
     {
@@ -255,6 +255,16 @@
   "items": [
     {
       "category": "model",
+      "lab": "Mistral",
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project u",
+      "date": "2026-12-04",
+      "importance": 5,
+      "tags": [],
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+    },
+    {
+      "category": "model",
       "lab": "Anthropic",
       "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
       "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own ",
@@ -272,6 +282,56 @@
       "importance": 4,
       "tags": [],
       "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionai",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consist",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September,",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals befor",
+      "date": "2026-12-04",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
     },
     {
       "category": "industry",
@@ -302,6 +362,76 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    },
+    {
+      "category": "research",
+      "lab": "OpenAI",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "November sponsors-only newsletter",
+      "summary": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "category": "model",
+      "lab": "Hugging Face",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "Ash: a leading Physical AI model built for the edge",
+      "date": "2026-12-04",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     {
       "category": "hardware",
@@ -355,46 +485,6 @@
     },
     {
       "category": "model",
-      "lab": "Anthropic",
-      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in ",
-      "date": "2026-12-03",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
-      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two year",
-      "date": "2026-12-03",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/"
-    },
-    {
-      "category": "research",
-      "lab": "Anthropic",
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead o",
-      "date": "2026-12-03",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/"
-    },
-    {
-      "category": "benchmark",
-      "lab": "OpenAI",
-      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in r",
-      "date": "2026-12-03",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/"
-    },
-    {
-      "category": "model",
       "lab": "AI",
       "title": "datasette-graphql 3.1a0",
       "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p> <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p> <ul> <li>GraphQL queries now run as the signed-in ",
@@ -402,16 +492,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Leading AI models are becoming increasingly difficult to monitor",
-      "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors",
-      "date": "2026-12-03",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/"
     },
     {
       "category": "industry",
@@ -614,16 +694,6 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "date": "2026-12-02",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Datasette Charts: Datasette Advent Day 2",
@@ -695,16 +765,6 @@
     },
     {
       "category": "industry",
-      "lab": "AI",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-    },
-    {
-      "category": "industry",
       "lab": "Hugging Face",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
       "summary": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
@@ -712,16 +772,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    },
-    {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
     },
     {
       "category": "industry",
@@ -1344,16 +1394,6 @@
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
     },
     {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "How iFood scales coding agents across 15,000 repositories",
@@ -1364,6 +1404,16 @@
       "url": "https://openai.com/business/customer-stories/ifood"
     },
     {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "date": "2026-11-24",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    {
       "category": "research",
       "lab": "OpenAI",
       "title": "How Intentful uses dots to make more time for growth",
@@ -1372,16 +1422,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/intentful-dots"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "summary": "<p><strong><a href=\"https://z.ai/blog/glm-5.4\">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a></strong></p> GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this:</p",
-      "date": "2026-11-23",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54/"
     },
     {
       "category": "model",
@@ -1412,46 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "summary": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "date": "2026-11-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "date": "2026-11-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "date": "2026-11-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "date": "2026-11-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
     }
   ]
 }

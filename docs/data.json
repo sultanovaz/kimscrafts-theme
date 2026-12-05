@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T17:55:50.403Z",
+  "updated": "2026-12-05T23:59:35.938Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 207
+    "fresh": 206
   },
   "ranking": [
     {
@@ -254,6 +254,26 @@
   ],
   "items": [
     {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards ",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with f",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+    },
+    {
       "category": "model",
       "lab": "Anthropic",
       "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
@@ -344,6 +364,36 @@
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "date": "2026-12-05",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "date": "2026-12-05",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "summary": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses a",
+      "date": "2026-12-05",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Jensen Huang does not recall",
@@ -392,26 +442,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionai",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-      "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consist",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
     },
     {
       "category": "product",
@@ -744,16 +774,6 @@
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
     },
     {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-    },
-    {
       "category": "model",
       "lab": "AI",
       "title": "datasette 1.0a47",
@@ -782,16 +802,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
     },
     {
       "category": "industry",
@@ -827,7 +837,7 @@
       "category": "industry",
       "lab": "Anthropic",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "date": "2026-12-02",
       "importance": 2,
       "tags": [],
@@ -1354,16 +1364,6 @@
       "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
     },
     {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "<p><strong><a href=\"https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical\">GPT 6.2 Astra Solves a Historical Mystery</a></strong></p> Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries:</p> <b",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
-    },
-    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
@@ -1414,16 +1414,6 @@
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
     },
     {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "How iFood scales coding agents across 15,000 repositories",
@@ -1432,6 +1422,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/ifood"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "date": "2026-11-24",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
     },
     {
       "category": "research",

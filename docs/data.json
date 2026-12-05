@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T07:39:02.911Z",
+  "updated": "2026-12-05T17:55:50.403Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 210
+    "fresh": 207
   },
   "ranking": [
     {
@@ -254,6 +254,86 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for ",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own ",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy ",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are w",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/"
+    },
+    {
+      "category": "model",
+      "lab": "Moonshot",
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $5",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence ",
+      "date": "2026-12-05",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    },
+    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -262,6 +342,26 @@
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "date": "2026-12-05",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "2026-12-05",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
       "category": "industry",
@@ -282,36 +382,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-    },
-    {
-      "category": "model",
-      "lab": "Mistral",
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project u",
-      "date": "2026-12-04",
-      "importance": 5,
-      "tags": [],
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own ",
-      "date": "2026-12-04",
-      "importance": 5,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
-    },
-    {
-      "category": "model",
-      "lab": "Alibaba",
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0",
-      "date": "2026-12-04",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
     },
     {
       "category": "hardware",
@@ -344,56 +414,6 @@
       "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
     },
     {
-      "category": "model",
-      "lab": "AI",
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September,",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals befor",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
-    },
-    {
-      "category": "industry",
-      "lab": "Meta",
-      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-      "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detectio",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
-    },
-    {
-      "category": "research",
-      "lab": "Anthropic",
-      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, bu",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
@@ -407,7 +427,7 @@
       "category": "product",
       "lab": "AI",
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web appli",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web applicat",
       "date": "2026-12-04",
       "importance": 2,
       "tags": [],
@@ -782,16 +802,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/leave-a-nest"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
     },
     {
       "category": "model",
@@ -1404,16 +1414,6 @@
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
     },
     {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/intentful-dots"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -1434,6 +1434,16 @@
       "url": "https://openai.com/business/customer-stories/ifood"
     },
     {
+      "category": "research",
+      "lab": "OpenAI",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "date": "2026-11-24",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/intentful-dots"
+    },
+    {
       "category": "model",
       "lab": "xAI",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
@@ -1442,16 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "date": "2026-11-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/introducing-shirudo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:10:13.853Z",
+  "updated": "2026-12-07T08:00:06.091Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -253,6 +253,16 @@
     }
   ],
   "items": [
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "summary": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.sim",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
     {
       "category": "industry",
       "lab": "Anthropic",
@@ -1282,16 +1292,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "<p><a href=\"https://news.ycombinator.com/item?id=50647673#50651685\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50647673\">The New York Times warns photographers not to update Photoshop over AI features</a> &mdash; Hacker News.</p><p>I had a NYT photographer ta",
-      "date": "2026-11-26",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/"
     },
     {
       "category": "product",

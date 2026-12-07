@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T08:00:06.091Z",
+  "updated": "2026-12-07T22:48:48.622Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 203
+    "fresh": 204
   },
   "ranking": [
     {
@@ -254,6 +254,196 @@
   ],
   "items": [
     {
+      "category": "benchmark",
+      "lab": "Anthropic",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercis",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
+    {
+      "category": "model",
+      "lab": "DeepSeek",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though. T",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI's role in layof",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder.",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. Th",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies an",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a ",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
+    },
+    {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate t",
+      "date": "2026-12-07",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "date": "2026-12-07",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+    },
+    {
       "category": "model",
       "lab": "Anthropic",
       "title": "LLM UI Smells & How to Avoid Them",
@@ -265,23 +455,13 @@
     },
     {
       "category": "industry",
-      "lab": "Anthropic",
-      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the ",
-      "date": "2026-12-06",
-      "importance": 4,
+      "lab": "Hugging Face",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "Harness Adapters for All, Now!",
+      "date": "2026-12-07",
+      "importance": 2,
       "tags": [],
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times",
-      "date": "2026-12-06",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+      "url": "https://huggingface.co/blog/harness-adapters-for-all"
     },
     {
       "category": "hardware",
@@ -306,36 +486,6 @@
     {
       "category": "industry",
       "lab": "AI",
-      "title": "Pangram's own CEO says people trust the AI detector more than they should",
-      "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use A",
-      "date": "2026-12-06",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "AI models may be building Plato's vision of one shared factual world",
-      "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesi",
-      "date": "2026-12-06",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An Open",
-      "date": "2026-12-06",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "date": "2026-12-06",
@@ -356,7 +506,7 @@
     {
       "category": "industry",
       "lab": "AI",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "summary": "This was probably inevitable.",
       "date": "2026-12-06",
       "importance": 2,
@@ -392,36 +542,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards ",
-      "date": "2026-12-05",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with f",
-      "date": "2026-12-05",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for ",
-      "date": "2026-12-05",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
     },
     {
       "category": "industry",
@@ -564,16 +684,6 @@
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-    },
-    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -635,16 +745,6 @@
     },
     {
       "category": "industry",
-      "lab": "AI",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-    },
-    {
-      "category": "industry",
       "lab": "OpenAI",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
@@ -694,16 +794,6 @@
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     },
     {
-      "category": "hardware",
-      "lab": "Google DeepMind",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-    },
-    {
       "category": "industry",
       "lab": "AI",
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
@@ -715,26 +805,6 @@
     },
     {
       "category": "hardware",
-      "lab": "Nvidia",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-    },
-    {
-      "category": "hardware",
       "lab": "Microsoft",
       "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
       "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
@@ -742,26 +812,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
     },
     {
       "category": "model",
@@ -1264,16 +1314,6 @@
       "url": "https://huggingface.co/blog/video-trainium3"
     },
     {
-      "category": "product",
-      "lab": "AI",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "summary": "<p><strong><a href=\"https://www.sqlite.org/rsync.html\">sqlite3_rsync: Database Remote-Copy Tool For SQLite</a></strong></p> This additional SQLite tool has been around for a while now - it was added as \"experimental\" <a href=\"https://www.sqlite.org/releaselog/3_47_0.html\">in SQLi",
-      "date": "2026-11-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"
-    },
-    {
       "category": "model",
       "lab": "Anthropic",
       "title": "Quoting Jack Despain Zhou",
@@ -1395,16 +1435,6 @@
     },
     {
       "category": "industry",
-      "lab": "AI",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-    },
-    {
-      "category": "industry",
       "lab": "Google DeepMind",
       "title": "Searching for distant planets with Astra",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
@@ -1422,36 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/ifood"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
-    },
-    {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/intentful-dots"
-    },
-    {
-      "category": "model",
-      "lab": "xAI",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-      "date": "2026-11-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/"
     }
   ]
 }

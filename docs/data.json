@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:50:33.722Z",
+  "updated": "2026-12-07T00:10:13.853Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -324,6 +324,46 @@
       "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
     },
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "date": "2026-12-06",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox th",
+      "date": "2026-12-06",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "date": "2026-12-06",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "date": "2026-12-06",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
       "category": "product",
       "lab": "AI",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -386,8 +426,8 @@
     {
       "category": "product",
       "lab": "AI",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datase",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datase",
       "date": "2026-12-05",
       "importance": 2,
       "tags": [],
@@ -714,16 +754,6 @@
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
-    },
-    {
       "category": "model",
       "lab": "Hugging Face",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -732,26 +762,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/allenai/molmo3"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
     },
     {
       "category": "industry",
@@ -1292,16 +1302,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/training-swarms"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Quoting Scott Aaronson",
-      "summary": "<blockquote cite=\"https://scottaaronson.blog/?p=10379\"><p>It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoe",
-      "date": "2026-11-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
     },
     {
       "category": "industry",

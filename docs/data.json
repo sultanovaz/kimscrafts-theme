@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T10:53:23.044Z",
+  "updated": "2026-12-08T23:30:13.051Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 205
+    "fresh": 209
   },
   "ranking": [
     {
@@ -255,6 +255,86 @@
   "items": [
     {
       "category": "industry",
+      "lab": "OpenAI",
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+      "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has de",
+      "date": "2026-12-08",
+      "importance": 4,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assis",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+    },
+    {
+      "category": "model",
+      "lab": "Microsoft",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Fi",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "category": "product",
+      "lab": "Anthropic",
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "AI systems raise more money and collect more signatures than seasoned pros",
+      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petit",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+      "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned tha",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"
+    },
+    {
+      "category": "industry",
       "lab": "AI",
       "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
       "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder.",
@@ -262,6 +342,266 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/"
+    },
+    {
+      "category": "industry",
+      "lab": "Microsoft",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Earshot: speech to text that stays on your device",
+      "summary": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p> I <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it workin",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/allenai/specter3"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "category": "model",
+      "lab": "xAI",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Quoting Anthropic",
+      "summary": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the ",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 brings precise creative control to your images",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "category": "product",
+      "lab": "OpenAI",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+    },
+    {
+      "category": "research",
+      "lab": "AI",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/millennium-expands-openai-access"
     },
     {
       "category": "industry",
@@ -344,56 +684,6 @@
       "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
     },
     {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. Th",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies an",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-      "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-      "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a ",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
-    },
-    {
-      "category": "research",
-      "lab": "Anthropic",
-      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate t",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -435,16 +725,6 @@
     },
     {
       "category": "industry",
-      "lab": "AI",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-    },
-    {
-      "category": "industry",
       "lab": "OpenAI",
       "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
@@ -475,26 +755,6 @@
     },
     {
       "category": "model",
-      "lab": "AI",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
-    },
-    {
-      "category": "model",
       "lab": "Anthropic",
       "title": "LLM UI Smells & How to Avoid Them",
       "summary": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.sim",
@@ -514,26 +774,6 @@
       "url": "https://huggingface.co/blog/harness-adapters-for-all"
     },
     {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-      "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every pred",
-      "date": "2026-12-06",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "date": "2026-12-06",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
@@ -544,36 +784,6 @@
       "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
-      "date": "2026-12-06",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "date": "2026-12-06",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-      "date": "2026-12-06",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "datasette-llm 0.2a0",
@@ -582,16 +792,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "date": "2026-12-05",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     {
       "category": "product",
@@ -606,42 +806,12 @@
     {
       "category": "research",
       "lab": "Anthropic",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "date": "2026-12-05",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "date": "2026-12-05",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-    },
-    {
-      "category": "research",
-      "lab": "Anthropic",
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "summary": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses a",
       "date": "2026-12-05",
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "date": "2026-12-05",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
     },
     {
       "category": "industry",
@@ -664,26 +834,6 @@
       "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
     },
     {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "date": "2026-12-05",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "date": "2026-12-04",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
@@ -704,16 +854,6 @@
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
     },
     {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-    },
-    {
       "category": "industry",
       "lab": "AI",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -722,16 +862,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
     },
     {
       "category": "model",
@@ -762,16 +892,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
     },
     {
       "category": "industry",
@@ -842,16 +962,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
-    },
-    {
-      "category": "model",
-      "lab": "Hugging Face",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
       "category": "industry",
@@ -1294,16 +1404,6 @@
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     },
     {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette-charts 0.5a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p> <p>After some extensive prototyping, I added three new chart types to Datasette Charts:</p> <ul> <li><a href=\"https://charts.datasette.io/gallery",
-      "date": "2026-11-28",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
-    },
-    {
       "category": "industry",
       "lab": "Hugging Face",
       "title": "Evaluating agents entirely on the Hub",
@@ -1312,16 +1412,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/agent-evals-on-the-hub"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "datasette-charts 0.4a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for an",
-      "date": "2026-11-27",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     {
       "category": "industry",
@@ -1356,102 +1446,12 @@
     {
       "category": "industry",
       "lab": "AI",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "date": "2026-11-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
       "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
       "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
       "date": "2026-11-25",
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "date": "2026-11-25",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "What's going on with the Riemann hypothesis?",
-      "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-      "summary": "Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-      "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "date": "2026-11-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T23:30:13.051Z",
+  "updated": "2026-12-09T11:12:41.830Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 209
+    "fresh": 206
   },
   "ranking": [
     {
@@ -254,6 +254,36 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "AI",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "summary": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and vide",
+      "date": "2026-12-09",
+      "importance": 4,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    },
+    {
+      "category": "research",
+      "lab": "AI",
+      "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+      "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, an",
+      "date": "2026-12-09",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette 1.0a48",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p> <p>Another substantial feature release for the Datasette alpha series:</p> <ul> <li>A new table filter form, which now includes autocomplete search against fore",
+      "date": "2026-12-09",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+    },
+    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
@@ -344,9 +374,39 @@
       "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/"
     },
     {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette 0.65.7",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p> <blockquote> <ul> <li>Fixed an exception caused by a POST to a non-write canned query. (<a href=\"https://github.com/simonw/datasette/issues/3172\">#3172</a>)</li",
+      "date": "2026-12-08",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p> A video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifyi",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "date": "2026-12-08",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    },
+    {
       "category": "industry",
       "lab": "Microsoft",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
       "date": "2026-12-08",
       "importance": 2,
@@ -526,8 +586,8 @@
     {
       "category": "product",
       "lab": "AI",
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
       "date": "2026-12-08",
       "importance": 2,
       "tags": [],
@@ -566,7 +626,7 @@
     {
       "category": "product",
       "lab": "OpenAI",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
       "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
       "date": "2026-12-08",
       "importance": 2,
@@ -674,16 +734,6 @@
       "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder.",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -742,16 +792,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     },
     {
       "category": "model",
@@ -1362,46 +1402,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "sqlite-utils 4.2.2",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p> <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqlite-utils</a>, featuring contributions from Sanidhya Saluja, Caldera,",
-      "date": "2026-11-29",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "summary": "<p>I made <a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">my second appearance</a> on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conver",
-      "date": "2026-11-29",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwi",
-      "date": "2026-11-28",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette-charts-pie 0.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I",
-      "date": "2026-11-28",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     },
     {
       "category": "industry",

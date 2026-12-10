@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T02:56:50.965Z",
+  "updated": "2026-12-10T18:01:36.000Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 204
+    "fresh": 203
   },
   "ranking": [
     {
@@ -254,6 +254,186 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+      "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More ove",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+      "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unne",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+      "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware i",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/"
+    },
+    {
+      "category": "model",
+      "lab": "Meta",
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, acco",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Accurate, robust transcription for real-world audio",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "category": "product",
+      "lab": "Google DeepMind",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "Training the next Olmo with Google Cloud TPUs",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    {
+      "category": "hardware",
+      "lab": "Anthropic",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    {
+      "category": "research",
+      "lab": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Hugging Face",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Quoting Claude Model 4",
+      "summary": "<blockquote cite=\"https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25\"><p>If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -264,6 +444,16 @@
       "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
     },
     {
+      "category": "product",
+      "lab": "AI",
+      "title": "PSF Fundraiser campaign for 2026",
+      "summary": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p> Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p> <p>Here's mine - I decided to recreate myself as a karaoke snake:</p> <p><img alt=",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/10/donate/"
+    },
+    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -272,6 +462,36 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "Phonon TTS now speaks 15 languages",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/phonon-15-languages"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "Accelerating Color’s beta development with open models",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/color-speech"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
     },
     {
       "category": "model",
@@ -382,16 +602,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/"
-    },
-    {
-      "category": "research",
-      "lab": "AI",
-      "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-      "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, an",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/"
     },
     {
       "category": "model",
@@ -564,26 +774,6 @@
       "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-    },
-    {
       "category": "research",
       "lab": "OpenAI",
       "title": "How much water and electricity does AI use?",
@@ -604,26 +794,6 @@
       "url": "https://huggingface.co/blog/recall-eval"
     },
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-      "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has de",
-      "date": "2026-12-08",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-      "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assis",
-      "date": "2026-12-08",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
-    },
-    {
       "category": "model",
       "lab": "Microsoft",
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -632,26 +802,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-      "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Fi",
-      "date": "2026-12-08",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
-    },
-    {
-      "category": "product",
-      "lab": "Anthropic",
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and",
-      "date": "2026-12-08",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
     },
     {
       "category": "model",
@@ -674,26 +824,6 @@
       "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
-    },
-    {
-      "category": "industry",
-      "lab": "Microsoft",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
-    },
-    {
       "category": "model",
       "lab": "Anthropic",
       "title": "Earshot: speech to text that stays on your device",
@@ -702,26 +832,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/8/earshot/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/allenai/specter3"
     },
     {
       "category": "industry",
@@ -1085,16 +1195,6 @@
     },
     {
       "category": "industry",
-      "lab": "Hugging Face",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "date": "2026-12-03",
-      "importance": 3,
-      "tags": [],
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-    },
-    {
-      "category": "industry",
       "lab": "AI",
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
@@ -1244,16 +1344,6 @@
       "url": "https://openai.com/business/customer-stories/godaddy"
     },
     {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "Momentic builds software tests that adapt as products change",
@@ -1262,6 +1352,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/momentic"
+    },
+    {
+      "category": "product",
+      "lab": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "date": "2026-12-02",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
       "category": "benchmark",
@@ -1274,16 +1374,6 @@
       "url": "https://huggingface.co/blog/voice-code-bench"
     },
     {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette 1.0a46",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a46\">datasette 1.0a46</a></p> <p>The big new feature in this alpha is large CSV imports, which I demonstrate in <a href=\"https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-d",
-      "date": "2026-12-01",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -1292,16 +1382,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "ty 1.0",
-      "summary": "<p><strong><a href=\"https://astral.sh/blog/ty-1.0\">ty 1.0</a></strong></p> Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".</p> <blockquote> <p><a href=\"https://github.com/astral-sh/ty\">ty</a> is now the default and most widely-de",
-      "date": "2026-12-01",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/1/ty/"
     },
     {
       "category": "research",
@@ -1372,86 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "summary": "AutoFA: Towards Targeted AI Improvement",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/nvidia/autofa"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Edge AI in wonderland",
-      "summary": "Edge AI in wonderland",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
     }
   ]
 }

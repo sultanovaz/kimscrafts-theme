@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T18:01:36.000Z",
+  "updated": "2026-12-11T09:11:58.799Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 203
+    "fresh": 201
   },
   "ranking": [
     {
@@ -255,6 +255,106 @@
   "items": [
     {
       "category": "model",
+      "lab": "AI",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "summary": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were",
+      "date": "2026-12-11",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "date": "2026-12-11",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "date": "2026-12-11",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "sqlite-utils 4.3",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\">an advent calendar video</a> about",
+      "date": "2026-12-10",
+      "importance": 4,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p> I added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.htm",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+    },
+    {
+      "category": "benchmark",
+      "lab": "Google DeepMind",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error r",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the U",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion mo",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyrigh",
+      "date": "2026-12-10",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+    },
+    {
+      "category": "model",
       "lab": "Anthropic",
       "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
       "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More ove",
@@ -302,6 +402,46 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "The Open Data Behind Nemotron Models",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
     },
     {
       "category": "model",
@@ -377,7 +517,7 @@
       "category": "hardware",
       "lab": "Anthropic",
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
       "date": "2026-12-10",
       "importance": 2,
       "tags": [],
@@ -414,6 +554,16 @@
       "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
     },
     {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/policies/au-privacy-information"
+    },
+    {
       "category": "hardware",
       "lab": "Hugging Face",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -422,6 +572,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     },
     {
       "category": "model",
@@ -564,46 +724,6 @@
       "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/"
     },
     {
-      "category": "research",
-      "lab": "Anthropic",
-      "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-      "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionag",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-      "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a ",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-      "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Ge",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-      "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the tes",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/"
-    },
-    {
       "category": "model",
       "lab": "AI",
       "title": "datasette 1.0a48",
@@ -704,16 +824,6 @@
       "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
     },
     {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-    },
-    {
       "category": "industry",
       "lab": "Hugging Face",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -724,26 +834,6 @@
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
-    },
-    {
       "category": "research",
       "lab": "OpenAI",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -752,26 +842,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
     },
     {
       "category": "research",
@@ -1255,16 +1325,6 @@
     },
     {
       "category": "model",
-      "lab": "AI",
-      "title": "datasette 1.0a47",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p> <p>Several neat new features in today's Datasette alpha:</p> <ul> <li>Incoming many-to-one rows are now represented on the table page in the same way as many-to",
-      "date": "2026-12-02",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/"
-    },
-    {
-      "category": "model",
       "lab": "OpenAI",
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -1272,16 +1332,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p> <a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of yo",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
     },
     {
       "category": "industry",
@@ -1344,16 +1394,6 @@
       "url": "https://openai.com/business/customer-stories/godaddy"
     },
     {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "date": "2026-12-02",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/momentic"
-    },
-    {
       "category": "product",
       "lab": "OpenAI",
       "title": "Bringing dots to more people in ChatGPT",
@@ -1364,6 +1404,16 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "date": "2026-12-02",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/momentic"
+    },
+    {
       "category": "benchmark",
       "lab": "Hugging Face",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -1372,16 +1422,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/voice-code-bench"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p> My open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've ",
-      "date": "2026-12-01",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
     },
     {
       "category": "research",
@@ -1412,46 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "date": "2026-12-01",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/openai-aws-reinvent-2026"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "date": "2026-11-30",
-      "importance": 3,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/netomi-2026"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "State of Open Source on Hugging Face: Fall 2026",
-      "date": "2026-11-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
     }
   ]
 }

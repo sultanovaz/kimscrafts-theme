@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12T02:25:24.587Z",
+  "updated": "2026-12-12T18:03:06.440Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 201
+    "fresh": 198
   },
   "ranking": [
     {
@@ -255,6 +255,76 @@
   "items": [
     {
       "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating ",
+      "date": "2026-12-12",
+      "importance": 4,
+      "tags": [],
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027",
+      "date": "2026-12-12",
+      "importance": 4,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "date": "2026-12-12",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the insti",
+      "date": "2026-12-12",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+    },
+    {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect se",
+      "date": "2026-12-12",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an",
+      "date": "2026-12-12",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "date": "2026-12-12",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "category": "model",
       "lab": "AI",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -352,16 +422,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-      "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
     },
     {
       "category": "model",
@@ -494,26 +554,6 @@
       "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
     },
     {
-      "category": "benchmark",
-      "lab": "Google DeepMind",
-      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-      "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error r",
-      "date": "2026-12-10",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the U",
-      "date": "2026-12-10",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
-    },
-    {
       "category": "model",
       "lab": "AI",
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
@@ -522,26 +562,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-      "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion mo",
-      "date": "2026-12-10",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyrigh",
-      "date": "2026-12-10",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
     },
     {
       "category": "hardware",
@@ -824,16 +844,6 @@
       "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
-    },
-    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -872,16 +882,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
     },
     {
       "category": "hardware",

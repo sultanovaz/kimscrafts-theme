@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T07:31:15.707Z",
+  "updated": "2026-12-14T00:50:23.073Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 196
+    "fresh": 194
   },
   "ranking": [
     {
@@ -254,6 +254,126 @@
   ],
   "items": [
     {
+      "category": "benchmark",
+      "lab": "Anthropic",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and mode",
+      "date": "2026-12-13",
+      "importance": 4,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p> Earlier this year I added the <code>shot-scraper video</code> command to my <a href=\"https://shot-scraper.datas",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themse",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd ",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable huma",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on t",
+      "date": "2026-12-13",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "date": "2026-12-13",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "date": "2026-12-13",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "date": "2026-12-13",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
       "category": "model",
       "lab": "OpenAI",
       "title": "datasette-auth-atproto 0.1",
@@ -272,16 +392,6 @@
       "importance": 4,
       "tags": [],
       "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027",
-      "date": "2026-12-12",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
     },
     {
       "category": "product",
@@ -332,16 +442,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an",
-      "date": "2026-12-12",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
     },
     {
       "category": "industry",
@@ -402,46 +502,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per ",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Midjourney is back with a major V9 update to its AI image generator",
-      "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interfa",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power wo",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
-    },
-    {
-      "category": "model",
-      "lab": "Alibaba",
-      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every el",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
     },
     {
       "category": "hardware",
@@ -704,16 +764,6 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
-      "category": "hardware",
-      "lab": "Anthropic",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "Honoring human rights defenders",
@@ -732,16 +782,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
     },
     {
       "category": "industry",
@@ -784,16 +824,6 @@
       "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-    },
-    {
       "category": "product",
       "lab": "AI",
       "title": "PSF Fundraiser campaign for 2026",
@@ -802,16 +832,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/10/donate/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
     },
     {
       "category": "industry",
@@ -1252,26 +1272,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Quoting Lawrence Lessig",
-      "summary": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ig",
-      "date": "2026-12-05",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "summary": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p> I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of ",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
     },
     {
       "category": "industry",

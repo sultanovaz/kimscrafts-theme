@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:23:42.886Z",
+  "updated": "2026-12-16T08:29:36.273Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -255,6 +255,126 @@
   "items": [
     {
       "category": "model",
+      "lab": "AI",
+      "title": "datasette 1.0a49",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a49\">datasette 1.0a49</a></p> <p>I covered the biggest feature in this release in <a href=\"https://simonwillison.net/2026/Dec/14/refactoring-tables/\">this advent video</a> a couple of days a",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+    },
+    {
+      "category": "model",
+      "lab": "Meta",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p> <a href=\"https://fly.io/\">Fly.io</a> released <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0<",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p> <p>A new plugin for <a href=\"https://agent.datasette.io/\">Datasette Agent</a> that lets your agent sessions execute",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p> <p>An underlying abstraction that currently powers just <a href=\"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-spri",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-secrets 0.3a1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p> <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in you",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+    },
+    {
+      "category": "model",
+      "lab": "Nvidia",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progr",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 3",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
+    },
+    {
+      "category": "benchmark",
+      "lab": "Anthropic",
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on s",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-secon",
+      "date": "2026-12-15",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
+    },
+    {
+      "category": "model",
       "lab": "Anthropic",
       "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
       "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder.",
@@ -304,14 +424,14 @@
       "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/"
     },
     {
-      "category": "product",
-      "lab": "AI",
-      "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
-      "summary": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf ",
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2: A frontier decision model",
       "date": "2026-12-15",
       "importance": 3,
       "tags": [],
-      "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     },
     {
       "category": "industry",
@@ -322,6 +442,146 @@
       "importance": 3,
       "tags": [],
       "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "Lyria 4: Evolving music generation into co-production",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "category": "model",
+      "lab": "Nvidia",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Ask HN: How do I stop getting dumber",
+      "summary": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p> <p>One of the most impactful pieces of programming a",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
     },
     {
       "category": "industry",
@@ -337,7 +597,7 @@
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
       "date": "2026-12-15",
       "importance": 2,
       "tags": [],
@@ -357,7 +617,7 @@
       "category": "industry",
       "lab": "Meta",
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "date": "2026-12-15",
       "importance": 2,
       "tags": [],
@@ -367,7 +627,7 @@
       "category": "model",
       "lab": "Anthropic",
       "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
       "date": "2026-12-15",
       "importance": 2,
       "tags": [],
@@ -384,6 +644,16 @@
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
     },
     {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -394,6 +664,26 @@
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
     },
     {
+      "category": "product",
+      "lab": "Hugging Face",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/diffusersjs"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/phonon-small"
+    },
+    {
       "category": "model",
       "lab": "Google DeepMind",
       "title": "sqlite-utils 4.4",
@@ -402,46 +692,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
-    },
-    {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The De",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allow",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four c",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-      "summary": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation mode",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
     },
     {
       "category": "research",
@@ -584,16 +834,6 @@
       "url": "https://openai.com/index/preserving-human-understanding"
     },
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/mixi-codex"
-    },
-    {
       "category": "product",
       "lab": "OpenAI",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -602,6 +842,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "date": "2026-12-14",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/mixi-codex"
     },
     {
       "category": "benchmark",
@@ -644,26 +894,6 @@
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "date": "2026-12-13",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "date": "2026-12-13",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "datasette-auth-atproto 0.1",
@@ -682,46 +912,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "date": "2026-12-12",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Google may have paused its work with data-labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "date": "2026-12-12",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "date": "2026-12-12",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "date": "2026-12-12",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
     },
     {
       "category": "model",
@@ -762,16 +952,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "date": "2026-12-11",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
     },
     {
       "category": "model",
@@ -852,16 +1032,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "The Open Data Behind Nemotron Models",
-      "summary": "The Open Data Behind Nemotron Models",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
     },
     {
       "category": "model",
@@ -1264,46 +1434,6 @@
       "url": "https://huggingface.co/blog/ssh-post-quantum"
     },
     {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "datasette-llm 0.3a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are ",
-      "date": "2026-12-07",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series<",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/7/llm/"
-    },
-    {
-      "category": "benchmark",
-      "lab": "Anthropic",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "summary": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercis",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Datasette release notes to Markdown",
-      "summary": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/datasette-release-notes\">Datasette release notes to Markdown</a></p> <p>Another deeply specific tool. Datasette's changelog is maintained <a href=\"https://github.com/simonw/datasette/blob/main/docs/changelog.rst\">",
-      "date": "2026-12-07",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
-    },
-    {
       "category": "industry",
       "lab": "AI",
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
@@ -1322,136 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "summary": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.sim",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Harness Adapters for All, Now!",
-      "summary": "Harness Adapters for All, Now!",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/harness-adapters-for-all"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox th",
-      "date": "2026-12-06",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "date": "2026-12-05",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
-    {
-      "category": "model",
-      "lab": "Hugging Face",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "Ash: a leading Physical AI model built for the edge",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
-      "category": "model",
-      "lab": "Alibaba",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "date": "2026-12-04",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/qwen4"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Microsoft",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "date": "2026-12-03",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ]
 }

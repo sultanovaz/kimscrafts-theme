@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:29:36.273Z",
+  "updated": "2026-12-16T19:25:44.955Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,6 +254,116 @@
   ],
   "items": [
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+      "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be u",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring ",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+    },
+    {
+      "category": "research",
+      "lab": "OpenAI",
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-qu",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "category": "research",
+      "lab": "AI",
+      "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+      "summary": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are aff",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+      "summary": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder.",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/"
+    },
+    {
+      "category": "benchmark",
+      "lab": "Anthropic",
+      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+      "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rollin",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/"
+    },
+    {
       "category": "model",
       "lab": "AI",
       "title": "datasette 1.0a49",
@@ -267,11 +377,111 @@
       "category": "model",
       "lab": "Meta",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "summary": "The Muse app will be available only on iOS in India at launch.",
       "date": "2026-12-16",
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "category": "industry",
+      "lab": "Meta",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Hugging Face Memo Series",
+      "summary": "Hugging Face Memo Series",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+    },
+    {
+      "category": "research",
+      "lab": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
     },
     {
       "category": "product",
@@ -352,76 +562,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
-    },
-    {
-      "category": "benchmark",
-      "lab": "Anthropic",
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on s",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-secon",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder.",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-      "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder.",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-      "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder.",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-      "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raise",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-      "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder.",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/"
     },
     {
       "category": "model",
@@ -534,16 +674,6 @@
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
     },
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/the-judgement-bubble"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "Dynamic Weird Machine Programming",
@@ -552,6 +682,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/the-judgement-bubble"
     },
     {
       "category": "model",
@@ -756,26 +896,6 @@
     {
       "category": "industry",
       "lab": "OpenAI",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
       "title": "Meet Skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "date": "2026-12-14",
@@ -792,26 +912,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     },
     {
       "category": "industry",
@@ -872,26 +972,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "date": "2026-12-13",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "date": "2026-12-13",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     },
     {
       "category": "model",
@@ -1372,86 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 brings precise creative control to your images",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Post-quantum SSH on the Hub",
-      "summary": "Post-quantum SSH on the Hub",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/ssh-post-quantum"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "date": "2026-12-07",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
     }
   ]
 }

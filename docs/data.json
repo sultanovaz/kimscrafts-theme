@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T19:25:44.955Z",
+  "updated": "2026-12-17T01:46:05.711Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 202
+    "fresh": 200
   },
   "ranking": [
     {
@@ -254,6 +254,86 @@
   ],
   "items": [
     {
+      "category": "product",
+      "lab": "Meta",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "date": "2026-12-17",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "date": "2026-12-17",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expres",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-enrichments 0.7a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p> <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows w",
+      "date": "2026-12-16",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -384,6 +464,36 @@
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
     },
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "xkcd 3338: Internet Friends",
+      "summary": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p> Today's xkcd is beautiful, and worth spending some time with (it's a long one). <p><small></small>Via <a href=\"https://lobste.rs/s/zxir67/internet_friends\">Lobste.rs</a></small></p> <p>Tags: ",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "category": "industry",
+      "lab": "Meta",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
       "category": "hardware",
       "lab": "AI",
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -412,6 +522,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "California Brown Pelican",
+      "summary": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173444/large",
+      "date": "2026-12-16",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
     },
     {
       "category": "industry",
@@ -552,16 +672,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
     },
     {
       "category": "model",
@@ -744,46 +854,6 @@
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
     },
     {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-    },
-    {
-      "category": "industry",
-      "lab": "Meta",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "How Meesho lets AI clear low-risk pull requests",
@@ -792,16 +862,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
     },
     {
       "category": "product",
@@ -872,16 +932,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
     },
     {
       "category": "industry",
@@ -1374,36 +1424,6 @@
       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
     },
     {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette 0.65.7",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p> <blockquote> <ul> <li>Fixed an exception caused by a POST to a non-write canned query. (<a href=\"https://github.com/simonw/datasette/issues/3172\">#3172</a>)</li",
-      "date": "2026-12-08",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/8/datasette/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p> A video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifyi",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Earshot: speech to text that stays on your device",
-      "summary": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p> I <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it workin",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/"
-    },
-    {
       "category": "industry",
       "lab": "AI",
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -1424,16 +1444,6 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
     },
     {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Quoting Anthropic",
-      "summary": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the ",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -1442,16 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/vulnerability-response-with-ai"
-    },
-    {
-      "category": "hardware",
-      "lab": "AI",
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
     }
   ]
 }

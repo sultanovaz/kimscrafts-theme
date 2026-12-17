@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:46:05.711Z",
+  "updated": "2026-12-17T09:43:01.818Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,6 +254,26 @@
   ],
   "items": [
     {
+      "category": "industry",
+      "lab": "Meta",
+      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+      "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder.",
+      "date": "2026-12-17",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "date": "2026-12-17",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    },
+    {
       "category": "product",
       "lab": "Meta",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -272,6 +292,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "category": "product",
+      "lab": "OpenAI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "category": "model",
@@ -307,7 +337,7 @@
       "category": "industry",
       "lab": "AI",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "date": "2026-12-16",
       "importance": 3,
       "tags": [],
@@ -664,16 +694,6 @@
       "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
     },
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 3",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/"
-    },
-    {
       "category": "model",
       "lab": "Google DeepMind",
       "title": "Gemini Decision 2: A frontier decision model",
@@ -784,16 +804,6 @@
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
     },
     {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "The judgement bubble",
@@ -802,6 +812,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
       "category": "model",
@@ -842,16 +862,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
     },
     {
       "category": "model",
@@ -984,16 +994,6 @@
       "url": "https://openai.com/index/preserving-human-understanding"
     },
     {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "How teams across MIXI build software with Codex",
@@ -1002,6 +1002,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/mixi-codex"
+    },
+    {
+      "category": "product",
+      "lab": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date": "2026-12-14",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
     },
     {
       "category": "benchmark",
@@ -1442,16 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "date": "2026-12-08",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/vulnerability-response-with-ai"
     }
   ]
 }

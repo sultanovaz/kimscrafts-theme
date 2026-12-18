@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T22:00:02.808Z",
+  "updated": "2026-12-18T05:14:25.666Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 203
+    "fresh": 199
   },
   "ranking": [
     {
@@ -255,6 +255,46 @@
   "items": [
     {
       "category": "model",
+      "lab": "AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+    },
+    {
+      "category": "hardware",
+      "lab": "Nvidia",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "category": "research",
+      "lab": "OpenAI",
+      "title": "Quoting Gilad Edelman",
+      "summary": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one ",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "category": "model",
       "lab": "Anthropic",
       "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
       "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal R",
@@ -282,6 +322,16 @@
       "importance": 4,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "UK mountains in the Grand Canyon",
+      "summary": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href",
+      "date": "2026-12-17",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
     },
     {
       "category": "industry",
@@ -432,6 +482,16 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+    },
+    {
+      "category": "model",
+      "lab": "xAI",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "date": "2026-12-17",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     },
     {
       "category": "industry",
@@ -675,16 +735,6 @@
     },
     {
       "category": "industry",
-      "lab": "AI",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "date": "2026-12-16",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-    },
-    {
-      "category": "industry",
       "lab": "Google DeepMind",
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
@@ -722,26 +772,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "date": "2026-12-16",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-    },
-    {
-      "category": "industry",
-      "lab": "Meta",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "date": "2026-12-16",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
     },
     {
       "category": "hardware",
@@ -892,16 +922,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-    },
-    {
-      "category": "model",
-      "lab": "Nvidia",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
     },
     {
       "category": "industry",
@@ -1414,16 +1434,6 @@
       "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
     },
     {
-      "category": "model",
-      "lab": "Meta",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0\">datasette-llama-server-mac 1.1.1a0</a></p> <p>A cheeky little plugin that bundles the latest complied macOS binary of <code>llama-server</code> from <a href=\"https:",
-      "date": "2026-12-09",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
-    },
-    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -1432,16 +1442,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-    },
-    {
-      "category": "model",
-      "lab": "Meta",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p> <a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand",
-      "date": "2026-12-09",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
     },
     {
       "category": "hardware",

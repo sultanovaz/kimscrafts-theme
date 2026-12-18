@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T05:14:25.666Z",
+  "updated": "2026-12-18T12:37:37.999Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 199
+    "fresh": 194
   },
   "ranking": [
     {
@@ -255,13 +255,73 @@
   "items": [
     {
       "category": "model",
-      "lab": "AI",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "lab": "Anthropic",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the stro",
       "date": "2026-12-18",
       "importance": 3,
       "tags": [],
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/"
+    },
+    {
+      "category": "model",
+      "lab": "Meta",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder.",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder.",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup ",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official API",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Quoting Hang Xu",
+      "summary": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requirin",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "llm-openai-via-codex 0.1a1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p> <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access ",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     },
     {
       "category": "industry",
@@ -284,6 +344,16 @@
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
     },
     {
+      "category": "model",
+      "lab": "AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
       "category": "research",
       "lab": "OpenAI",
       "title": "Quoting Gilad Edelman",
@@ -302,16 +372,6 @@
       "importance": 4,
       "tags": [],
       "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass",
-      "date": "2026-12-17",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/"
     },
     {
       "category": "model",
@@ -416,7 +476,7 @@
     {
       "category": "model",
       "lab": "AI",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "date": "2026-12-17",
       "importance": 3,
@@ -432,46 +492,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searche",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help ",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-      "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script faile",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/"
     },
     {
       "category": "model",
@@ -1382,26 +1402,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Quoting Claude Model 4",
-      "summary": "<blockquote cite=\"https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25\"><p>If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "PSF Fundraiser campaign for 2026",
-      "summary": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p> Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p> <p>Here's mine - I decided to recreate myself as a karaoke snake:</p> <p><img alt=",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/10/donate/"
     },
     {
       "category": "industry",

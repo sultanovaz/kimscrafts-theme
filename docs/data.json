@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:26:57.055Z",
+  "updated": "2026-12-19T09:06:55.936Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,6 +254,16 @@
   ],
   "items": [
     {
+      "category": "benchmark",
+      "lab": "Anthropic",
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Lab",
+      "date": "2026-12-19",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
+    },
+    {
       "category": "model",
       "lab": "AI",
       "title": "datasette-import-from-url 0.1a1",
@@ -382,16 +392,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official API",
-      "date": "2026-12-18",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
     },
     {
       "category": "product",
@@ -586,12 +586,12 @@
     {
       "category": "industry",
       "lab": "OpenAI",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "date": "2026-12-18",
       "importance": 2,
       "tags": [],
-      "url": "https://openai.com/index/faster-inference-with-etched"
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     {
       "category": "research",
@@ -602,6 +602,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
       "category": "model",
@@ -1114,16 +1124,6 @@
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
     },
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/the-judgement-bubble"
-    },
-    {
       "category": "model",
       "lab": "OpenAI",
       "title": "Dynamic Weird Machine Programming",
@@ -1132,6 +1132,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/the-judgement-bubble"
     },
     {
       "category": "model",
@@ -1442,16 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "Accurate, robust transcription for real-world audio",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
     }
   ]
 }

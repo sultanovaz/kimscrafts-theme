@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:05:32.532Z",
+  "updated": "2026-12-19T23:51:17.023Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -352,6 +352,36 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Quoting Maciej Cegłowski",
+      "summary": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI hel",
+      "date": "2026-12-19",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "date": "2026-12-19",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "category": "research",
+      "lab": "Anthropic",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "date": "2026-12-19",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     },
     {
       "category": "model",
@@ -834,16 +864,6 @@
       "url": "https://openai.com/index/global-post-election-report"
     },
     {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "date": "2026-12-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
-    },
-    {
       "category": "industry",
       "lab": "AI",
       "title": "Open models had a moment this year: Here's what you need to know about them.",
@@ -852,16 +872,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "date": "2026-12-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
     },
     {
       "category": "product",
@@ -1372,16 +1382,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p> The <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
     },
     {
       "category": "model",

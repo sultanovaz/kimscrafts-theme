@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T19:44:20.480Z",
+  "updated": "2026-12-19T00:26:57.055Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 197
+    "fresh": 193
   },
   "ranking": [
     {
@@ -254,6 +254,26 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-import-from-url 0.1a1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">t",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-open-data-search 0.1a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+    },
+    {
       "category": "industry",
       "lab": "Microsoft",
       "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
@@ -282,6 +302,26 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span cla",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
     },
     {
       "category": "industry",
@@ -384,6 +424,66 @@
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
     },
     {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "date": "2026-12-18",
+      "importance": 3,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "category": "product",
+      "lab": "Google DeepMind",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datas",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -422,6 +522,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "category": "product",
+      "lab": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
       "category": "industry",
@@ -472,6 +582,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
       "category": "research",
@@ -536,7 +656,7 @@
     {
       "category": "industry",
       "lab": "Mistral",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "date": "2026-12-17",
       "importance": 3,
@@ -626,8 +746,8 @@
     {
       "category": "industry",
       "lab": "AI",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities e",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities ",
       "date": "2026-12-17",
       "importance": 2,
       "tags": [],
@@ -677,7 +797,7 @@
       "category": "model",
       "lab": "Anthropic",
       "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "date": "2026-12-17",
       "importance": 2,
       "tags": [],
@@ -735,26 +855,6 @@
     },
     {
       "category": "product",
-      "lab": "Meta",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "date": "2026-12-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-    },
-    {
-      "category": "industry",
-      "lab": "Anthropic",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "date": "2026-12-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    },
-    {
-      "category": "product",
       "lab": "OpenAI",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -802,16 +902,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "date": "2026-12-16",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
     },
     {
       "category": "model",
@@ -1214,16 +1304,6 @@
       "url": "https://openai.com/index/preserving-human-understanding"
     },
     {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "How teams across MIXI build software with Codex",
@@ -1232,6 +1312,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/mixi-codex"
+    },
+    {
+      "category": "product",
+      "lab": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date": "2026-12-14",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
     },
     {
       "category": "benchmark",
@@ -1275,16 +1365,6 @@
     },
     {
       "category": "model",
-      "lab": "Anthropic",
-      "title": "GPT-6.3 Astra",
-      "summary": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p> Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p> <p>OpenAI's self-reported benchmarks are strong:</p> <blockquote> <p>On Terminal-Benc",
-      "date": "2026-12-11",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-    },
-    {
-      "category": "model",
       "lab": "Google DeepMind",
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p> The <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL",
@@ -1292,26 +1372,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette-graphql 3.2a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p> <blockquote> <ul> <li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql<",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "summary": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were",
-      "date": "2026-12-11",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
     },
     {
       "category": "model",
@@ -1366,26 +1426,6 @@
     {
       "category": "model",
       "lab": "AI",
-      "title": "sqlite-utils 4.3",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\">an advent calendar video</a> about",
-      "date": "2026-12-10",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p> I added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.htm",
-      "date": "2026-12-10",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
       "summary": "Panos Panay hints at smart glasses and various form factors.",
       "date": "2026-12-10",
@@ -1412,46 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/investing-in-san-francisco-housing"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/honoring-human-rights-defenders"
-    },
-    {
-      "category": "research",
-      "lab": "Google DeepMind",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "date": "2026-12-10",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/policies/au-privacy-information"
     }
   ]
 }

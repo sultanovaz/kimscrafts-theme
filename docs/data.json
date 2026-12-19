@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:57:53.704Z",
+  "updated": "2026-12-19T19:05:32.532Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -285,6 +285,16 @@
     },
     {
       "category": "research",
+      "lab": "OpenAI",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted abou",
+      "date": "2026-12-19",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/"
+    },
+    {
+      "category": "research",
       "lab": "Anthropic",
       "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
       "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not",
@@ -362,16 +372,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
-    },
-    {
-      "category": "industry",
-      "lab": "Microsoft",
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Allia",
-      "date": "2026-12-18",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
     },
     {
       "category": "model",

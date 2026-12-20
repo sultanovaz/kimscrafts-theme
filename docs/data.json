@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T17:17:14.291Z",
+  "updated": "2026-12-20T21:32:13.375Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 188
+    "fresh": 178
   },
   "ranking": [
     {
@@ -254,104 +254,24 @@
   ],
   "items": [
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughl",
+      "category": "hardware",
+      "lab": "AI",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
       "date": "2026-12-20",
-      "importance": 4,
+      "importance": 2,
       "tags": [],
-      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     },
     {
       "category": "industry",
       "lab": "AI",
-      "title": "Tech companies are using terms of service to block independent AI tests",
-      "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially comm",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
       "date": "2026-12-20",
-      "importance": 4,
+      "importance": 2,
       "tags": [],
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
-    },
-    {
-      "category": "model",
-      "lab": "DeepSeek",
-      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute al",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. ",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
-    },
-    {
-      "category": "product",
-      "lab": "Meta",
-      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-      "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
-      "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackli",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof has",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-      "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Be",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-      "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra ",
-      "date": "2026-12-20",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
     },
     {
       "category": "industry",
@@ -735,16 +655,6 @@
     },
     {
       "category": "model",
-      "lab": "AI",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-    },
-    {
-      "category": "model",
       "lab": "Google DeepMind",
       "title": "re2-pyodide v1.1.20261208",
       "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p> <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provides a fast and safe regular expression implementation, designed to ha",
@@ -852,16 +762,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "date": "2026-12-17",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
     },
     {
       "category": "industry",
@@ -1452,6 +1352,106 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+    },
+    {
+      "category": "industry",
+      "lab": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Accurate, robust transcription for real-world audio",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    {
+      "category": "research",
+      "lab": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/policies/au-privacy-information"
+    },
+    {
+      "category": "hardware",
+      "lab": "Hugging Face",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "Phonon TTS now speaks 15 languages",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/phonon-15-languages"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "Accelerating Color’s beta development with open models",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/color-speech"
+    },
+    {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "date": "2026-12-10",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
     }
   ]
 }

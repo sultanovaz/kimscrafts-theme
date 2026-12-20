@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T23:51:17.023Z",
+  "updated": "2026-12-20T04:54:02.753Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 193
+    "fresh": 189
   },
   "ranking": [
     {
@@ -352,6 +352,16 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p> A behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs",
+      "date": "2026-12-19",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
     },
     {
       "category": "industry",
@@ -1362,16 +1372,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "datasette-auth-atproto 0.1",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p> <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's ad",
-      "date": "2026-12-12",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
       "category": "product",

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T04:54:02.753Z",
+  "updated": "2026-12-20T12:05:55.611Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 189
+    "fresh": 188
   },
   "ranking": [
     {
@@ -254,6 +254,46 @@
   ],
   "items": [
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackli",
+      "date": "2026-12-20",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof has",
+      "date": "2026-12-20",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Be",
+      "date": "2026-12-20",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra ",
+      "date": "2026-12-20",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
+    },
+    {
       "category": "model",
       "lab": "OpenAI",
       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
@@ -272,16 +312,6 @@
       "importance": 4,
       "tags": [],
       "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/"
-    },
-    {
-      "category": "model",
-      "lab": "Meta",
-      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-      "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic cod",
-      "date": "2026-12-19",
-      "importance": 4,
-      "tags": [],
-      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
     },
     {
       "category": "research",
@@ -322,36 +352,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus",
-      "date": "2026-12-19",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's m",
-      "date": "2026-12-19",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
-    },
-    {
-      "category": "benchmark",
-      "lab": "Anthropic",
-      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Lab",
-      "date": "2026-12-19",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
     },
     {
       "category": "model",

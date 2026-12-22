@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:36:08.484Z",
+  "updated": "2026-12-22T06:39:44.797Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,6 +254,16 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in t",
+      "date": "2026-12-21",
+      "importance": 4,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
@@ -262,6 +272,16 @@
       "importance": 4,
       "tags": [],
       "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Quoting Artificial Analysis",
+      "summary": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</",
+      "date": "2026-12-21",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
     },
     {
       "category": "model",
@@ -366,7 +386,7 @@
     {
       "category": "industry",
       "lab": "Microsoft",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "date": "2026-12-21",
       "importance": 2,
@@ -487,7 +507,7 @@
       "category": "industry",
       "lab": "AI",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "date": "2026-12-21",
       "importance": 2,
       "tags": [],
@@ -562,6 +582,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date": "2026-12-21",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
       "category": "model",
@@ -864,16 +894,6 @@
       "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "date": "2026-12-18",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -882,6 +902,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "category": "research",
+      "lab": "OpenAI",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/market-beyond-your-means"
     },
     {
       "category": "model",
@@ -1254,16 +1284,6 @@
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
     },
     {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
       "category": "industry",
       "lab": "OpenAI",
       "title": "The judgement bubble",
@@ -1272,6 +1292,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
       "category": "model",
@@ -1342,16 +1372,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/phonon-small"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "sqlite-utils 4.4",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.4\">sqlite-utils 4.4</a></p> <blockquote> <p><code>table.transform()</code> and <code>table.extract()</code> now accept a <code>before_swap=</code> callback. You can use this to <a href=\"ht",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
     },
     {
       "category": "research",
@@ -1432,26 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
-    },
-    {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/preserving-human-understanding"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/mixi-codex"
     }
   ]
 }

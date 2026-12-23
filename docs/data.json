@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T05:55:35.342Z",
+  "updated": "2026-12-23T13:40:55.346Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 197
+    "fresh": 195
   },
   "ranking": [
     {
@@ -254,6 +254,46 @@
   ],
   "items": [
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage govern",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicite",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Quoting Boris Cherny",
+      "summary": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"h",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the c",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/"
+    },
+    {
       "category": "model",
       "lab": "Anthropic",
       "title": "datasette-export-database 0.3a3",
@@ -352,36 +392,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few yea",
-      "date": "2026-12-22",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after y",
-      "date": "2026-12-22",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
-    },
-    {
-      "category": "model",
-      "lab": "Meta",
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expand",
-      "date": "2026-12-22",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
     },
     {
       "category": "product",
@@ -1302,16 +1312,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p> <p>A new plugin for <a href=\"https://agent.datasette.io/\">Datasette Agent</a> that lets your agent sessions execute",
-      "date": "2026-12-15",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
     },
     {
       "category": "model",

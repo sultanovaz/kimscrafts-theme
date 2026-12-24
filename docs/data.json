@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T01:24:42.391Z",
+  "updated": "2026-12-24T10:14:31.649Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 181
+    "fresh": 192
   },
   "ranking": [
     {
@@ -256,12 +256,92 @@
     {
       "category": "industry",
       "lab": "Anthropic",
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended ",
+      "date": "2026-12-24",
+      "importance": 4,
+      "tags": [],
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also w",
+      "date": "2026-12-24",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still of",
+      "date": "2026-12-24",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent thei",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "date": "2026-12-23",
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "category": "product",
+      "lab": "Google DeepMind",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jaz",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+    },
+    {
+      "category": "product",
+      "lab": "Microsoft",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in ",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage govern",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicite",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/"
     },
     {
       "category": "model",
@@ -272,6 +352,16 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the c",
+      "date": "2026-12-23",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/"
     },
     {
       "category": "product",
@@ -302,6 +392,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "date": "2026-12-23",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     },
     {
       "category": "hardware",
@@ -345,6 +445,16 @@
     },
     {
       "category": "model",
+      "lab": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "date": "2026-12-23",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "category": "model",
       "lab": "Anthropic",
       "title": "datasette-export-database 0.3a3",
       "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"h",
@@ -372,6 +482,16 @@
       "importance": 3,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since Apr",
+      "date": "2026-12-22",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/"
     },
     {
       "category": "product",
@@ -522,16 +642,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "date": "2026-12-21",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
     },
     {
       "category": "industry",
@@ -735,16 +845,6 @@
     },
     {
       "category": "model",
-      "lab": "OpenAI",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "date": "2026-12-21",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
-      "category": "model",
       "lab": "Google DeepMind",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
@@ -752,6 +852,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "date": "2026-12-21",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
       "category": "product",
@@ -944,16 +1054,6 @@
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
     },
     {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "date": "2026-12-18",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/faster-inference-with-etched"
-    },
-    {
       "category": "research",
       "lab": "OpenAI",
       "title": "Market beyond your means",
@@ -972,6 +1072,16 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "date": "2026-12-18",
+      "importance": 2,
+      "tags": [],
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
       "category": "model",
@@ -1342,116 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-    },
-    {
-      "category": "product",
-      "lab": "Hugging Face",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/diffusersjs"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/phonon-small"
-    },
-    {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "Is insurance the answer?",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://openai.com/index/is-insurance-the-answer"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "date": "2026-12-14",
-      "importance": 3,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/norad-tracks-santa-2026"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "Meet Skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/meet-skydive"
-    },
-    {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/index/preserving-human-understanding"
-    },
-    {
-      "category": "product",
-      "lab": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date": "2026-12-14",
-      "importance": 2,
-      "tags": [],
-      "url": "https://openai.com/business/customer-stories/mixi-codex"
     }
   ]
 }

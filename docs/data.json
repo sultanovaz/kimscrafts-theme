@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:07:19.059Z",
+  "updated": "2026-12-26T09:50:52.036Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,6 +254,56 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Alibaba",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it ",
+      "date": "2026-12-26",
+      "importance": 4,
+      "tags": [],
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Ant",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+    },
+    {
+      "category": "product",
+      "lab": "Mistral",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder.",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble ",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "summary": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity ",
+      "date": "2026-12-26",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
       "category": "hardware",
       "lab": "OpenAI",
       "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
@@ -324,16 +374,6 @@
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
     },
     {
-      "category": "benchmark",
-      "lab": "Google DeepMind",
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing informa",
-      "date": "2026-12-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
-    },
-    {
       "category": "industry",
       "lab": "AI",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -352,36 +392,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article",
-      "date": "2026-12-24",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind ",
-      "date": "2026-12-24",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debat",
-      "date": "2026-12-24",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
     },
     {
       "category": "product",
@@ -1258,16 +1268,6 @@
       "lab": "AI",
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
       "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expres",
-      "date": "2026-12-16",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette-enrichments 0.7a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p> <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a",
       "date": "2026-12-16",
       "importance": 3,
       "tags": [],

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:38:45.957Z",
+  "updated": "2026-12-26T21:45:21.612Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -264,6 +264,36 @@
       "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
     },
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw t",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
       "category": "model",
       "lab": "Anthropic",
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -352,16 +382,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
-    },
-    {
-      "category": "hardware",
-      "lab": "Nvidia",
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI",
-      "date": "2026-12-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
     },
     {
       "category": "model",
@@ -725,16 +745,6 @@
     },
     {
       "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "date": "2026-12-21",
-      "importance": 3,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-    },
-    {
-      "category": "industry",
       "lab": "Microsoft",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -822,16 +832,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "date": "2026-12-21",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
     },
     {
       "category": "industry",

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T09:50:52.036Z",
+  "updated": "2026-12-26T17:38:45.957Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 187
+    "fresh": 186
   },
   "ranking": [
     {
@@ -266,6 +266,46 @@
     {
       "category": "model",
       "lab": "Anthropic",
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+    },
+    {
+      "category": "research",
+      "lab": "AI",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller resea",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+    },
+    {
+      "category": "model",
+      "lab": "AI",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+    },
+    {
+      "category": "model",
+      "lab": "DeepSeek",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
+      "date": "2026-12-26",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
       "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Ant",
       "date": "2026-12-26",
@@ -324,26 +364,6 @@
       "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
     },
     {
-      "category": "industry",
-      "lab": "Meta",
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating t",
-      "date": "2026-12-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
-    },
-    {
-      "category": "industry",
-      "lab": "OpenAI",
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. Th",
-      "date": "2026-12-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
-    },
-    {
       "category": "model",
       "lab": "Anthropic",
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
@@ -354,24 +374,14 @@
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
     },
     {
-      "category": "industry",
+      "category": "model",
       "lab": "AI",
-      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a ",
+      "title": "datasette-sparklines 0.1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p> <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p> <p><img",
       "date": "2026-12-25",
       "importance": 3,
       "tags": [],
-      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently ",
-      "date": "2026-12-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
     },
     {
       "category": "industry",
@@ -1262,16 +1272,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/smolswarm"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expres",
-      "date": "2026-12-16",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
     },
     {
       "category": "model",

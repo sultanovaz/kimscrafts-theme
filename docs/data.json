@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27T13:08:05.789Z",
+  "updated": "2026-12-27T19:42:02.254Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 185
+    "fresh": 186
   },
   "ranking": [
     {
@@ -254,6 +254,36 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to q",
+      "date": "2026-12-27",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though",
+      "date": "2026-12-27",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+    },
+    {
+      "category": "model",
+      "lab": "Meta",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger ",
+      "date": "2026-12-27",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "Endings and Beginnings",
@@ -292,6 +322,36 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "date": "2026-12-27",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "date": "2026-12-27",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini",
+      "date": "2026-12-27",
+      "importance": 2,
+      "tags": [],
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
       "category": "industry",
@@ -372,36 +432,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
-    },
-    {
-      "category": "model",
-      "lab": "DeepSeek",
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Ant",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
-    },
-    {
-      "category": "product",
-      "lab": "Mistral",
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder.",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
     },
     {
       "category": "model",
@@ -832,26 +862,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "date": "2026-12-21",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "date": "2026-12-21",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
     },
     {
       "category": "industry",
@@ -1442,16 +1452,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
     }
   ]
 }

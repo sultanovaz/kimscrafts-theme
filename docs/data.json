@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T21:45:21.612Z",
+  "updated": "2026-12-27T05:38:24.093Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 186
+    "fresh": 185
   },
   "ranking": [
     {

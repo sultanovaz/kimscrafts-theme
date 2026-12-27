@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:38:24.093Z",
+  "updated": "2026-12-27T13:08:05.789Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,14 +254,64 @@
   ],
   "items": [
     {
-      "category": "model",
-      "lab": "Alibaba",
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it ",
-      "date": "2026-12-26",
-      "importance": 4,
+      "category": "industry",
+      "lab": "AI",
+      "title": "Endings and Beginnings",
+      "summary": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I",
+      "date": "2026-12-27",
+      "importance": 3,
       "tags": [],
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "category": "model",
+      "lab": "OpenAI",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, a",
+      "date": "2026-12-27",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+    },
+    {
+      "category": "model",
+      "lab": "Nvidia",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own",
+      "date": "2026-12-27",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+    },
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outle",
+      "date": "2026-12-27",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Publishing Git repos with a static site generator",
+      "summary": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hos",
+      "date": "2026-12-27",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    },
+    {
+      "category": "product",
+      "lab": "AI",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard in",
+      "date": "2026-12-27",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     },
     {
       "category": "industry",
@@ -356,32 +406,12 @@
     {
       "category": "model",
       "lab": "Anthropic",
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble ",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
       "title": "Quoting Sholto Douglas, Anthropic",
       "summary": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity ",
       "date": "2026-12-26",
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-    },
-    {
-      "category": "hardware",
-      "lab": "OpenAI",
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a sing",
-      "date": "2026-12-25",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
     },
     {
       "category": "model",
@@ -1146,16 +1176,6 @@
     {
       "category": "model",
       "lab": "Google DeepMind",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0\">datasette-enrichments-re2 0.2a0</a></p> <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href=\"\">re",
-      "date": "2026-12-17",
-      "importance": 4,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
       "title": "UK mountains in the Grand Canyon",
       "summary": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href",
       "date": "2026-12-17",
@@ -1174,16 +1194,6 @@
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
     },
     {
-      "category": "product",
-      "lab": "AI",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p> Today's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a gues",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
-    },
-    {
       "category": "industry",
       "lab": "Hugging Face",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -1192,16 +1202,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "re2-pyodide v1.1.20261208",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p> <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provides a fast and safe regular expression implementation, designed to ha",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
     },
     {
       "category": "industry",

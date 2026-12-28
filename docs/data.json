@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:01:14.212Z",
+  "updated": "2026-12-28T11:19:25.156Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -256,6 +256,36 @@
     {
       "category": "model",
       "lab": "Google DeepMind",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosa",
+      "date": "2026-12-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+    },
+    {
+      "category": "research",
+      "lab": "AI",
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was ",
+      "date": "2026-12-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+    },
+    {
+      "category": "hardware",
+      "lab": "AI",
+      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Moderniz",
+      "date": "2026-12-28",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
       "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
       "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to q",
       "date": "2026-12-27",
@@ -412,36 +442,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
-    },
-    {
-      "category": "research",
-      "lab": "AI",
-      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller resea",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The",
-      "date": "2026-12-26",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
     },
     {
       "category": "model",

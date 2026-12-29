@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:12:22.565Z",
+  "updated": "2026-12-29T23:31:26.122Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -254,6 +254,36 @@
   ],
   "items": [
     {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Datasette video advent calendar retrospective",
+      "summary": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. ",
+      "date": "2026-12-29",
+      "importance": 4,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "category": "industry",
+      "lab": "Anthropic",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of",
+      "date": "2026-12-29",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+    },
+    {
+      "category": "model",
+      "lab": "Google DeepMind",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With ",
+      "date": "2026-12-29",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+    },
+    {
       "category": "industry",
       "lab": "AI",
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -314,6 +344,26 @@
       "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
     },
     {
+      "category": "industry",
+      "lab": "AI",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "date": "2026-12-29",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "date": "2026-12-29",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
       "category": "hardware",
       "lab": "Nvidia",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -362,26 +412,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
-    },
-    {
-      "category": "industry",
-      "lab": "Google DeepMind",
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager pl",
-      "date": "2026-12-28",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosa",
-      "date": "2026-12-28",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
     },
     {
       "category": "industry",
@@ -742,26 +772,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "date": "2026-12-22",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "date": "2026-12-22",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     },
     {
       "category": "model",
@@ -1192,16 +1202,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://huggingface.co/blog/qwen4-harness-adapters"
-    },
-    {
-      "category": "model",
-      "lab": "Google DeepMind",
-      "title": "UK mountains in the Grand Canyon",
-      "summary": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href",
-      "date": "2026-12-17",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
     },
     {
       "category": "industry",

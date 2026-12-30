@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T23:31:26.122Z",
+  "updated": "2026-12-30T06:12:45.839Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 185
+    "fresh": 183
   },
   "ranking": [
     {
@@ -253,6 +253,36 @@
     }
   ],
   "items": [
+    {
+      "category": "industry",
+      "lab": "OpenAI",
+      "title": "Jarvis",
+      "summary": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generativ",
+      "date": "2026-12-30",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Quoting Amos Wenger",
+      "summary": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply hel",
+      "date": "2026-12-30",
+      "importance": 2,
+      "tags": [],
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    },
+    {
+      "category": "industry",
+      "lab": "Meta",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "date": "2026-12-30",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
     {
       "category": "model",
       "lab": "Anthropic",
@@ -696,16 +726,6 @@
     {
       "category": "industry",
       "lab": "AI",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "date": "2026-12-23",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "date": "2026-12-23",
@@ -1056,16 +1076,6 @@
     {
       "category": "model",
       "lab": "OpenAI",
-      "title": "llm-openai-via-codex 0.1a1",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p> <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access ",
-      "date": "2026-12-18",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
-    },
-    {
-      "category": "model",
-      "lab": "OpenAI",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "date": "2026-12-18",
@@ -1152,16 +1162,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "category": "research",
-      "lab": "OpenAI",
-      "title": "Quoting Gilad Edelman",
-      "summary": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one ",
-      "date": "2026-12-18",
-      "importance": 2,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
     },
     {
       "category": "research",

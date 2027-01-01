@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T06:46:00.771Z",
+  "updated": "2027-01-01T17:20:47.757Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 172
+    "fresh": 170
   },
   "ranking": [
     {
@@ -254,6 +254,66 @@
   ],
   "items": [
     {
+      "category": "research",
+      "lab": "Microsoft",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days ",
+      "date": "2027-01-01",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with ",
+      "date": "2027-01-01",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+    },
+    {
+      "category": "model",
+      "lab": "xAI",
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 mil",
+      "date": "2027-01-01",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+    },
+    {
+      "category": "product",
+      "lab": "Anthropic",
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the",
+      "date": "2027-01-01",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+    },
+    {
+      "category": "model",
+      "lab": "Anthropic",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic d",
+      "date": "2027-01-01",
+      "importance": 3,
+      "tags": [],
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "date": "2027-01-01",
+      "importance": 2,
+      "tags": [],
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    },
+    {
       "category": "product",
       "lab": "AI",
       "title": "Quoting Ben Collins",
@@ -352,56 +412,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-      "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI ",
-      "date": "2026-12-30",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training pr",
-      "date": "2026-12-30",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
-    },
-    {
-      "category": "product",
-      "lab": "AI",
-      "title": "When AI agents call, South Korea says it's OK to hang up",
-      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea say",
-      "date": "2026-12-30",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training ",
-      "date": "2026-12-30",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
-    },
-    {
-      "category": "model",
-      "lab": "Alibaba",
-      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-      "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alib",
-      "date": "2026-12-30",
-      "importance": 3,
-      "tags": [],
-      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
     },
     {
       "category": "model",
@@ -1412,16 +1422,6 @@
       "importance": 3,
       "tags": [],
       "url": "https://openai.com/index/enterprise-ai-in-2027"
-    },
-    {
-      "category": "industry",
-      "lab": "AI",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "date": "2026-12-15",
-      "importance": 2,
-      "tags": [],
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
     },
     {
       "category": "industry",

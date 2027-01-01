@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T17:20:47.757Z",
+  "updated": "2027-01-01T23:32:26.121Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
     "curated": 89,
-    "fresh": 170
+    "fresh": 168
   },
   "ranking": [
     {
@@ -306,6 +306,16 @@
     {
       "category": "industry",
       "lab": "AI",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "date": "2027-01-01",
+      "importance": 2,
+      "tags": [],
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+      "category": "industry",
+      "lab": "AI",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "date": "2027-01-01",
@@ -414,6 +424,16 @@
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
+      "category": "industry",
+      "lab": "Hugging Face",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "date": "2026-12-31",
+      "importance": 2,
+      "tags": [],
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
       "category": "model",
       "lab": "Google DeepMind",
       "title": "Quoting Helen Toner",
@@ -462,16 +482,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-    },
-    {
-      "category": "industry",
-      "lab": "Hugging Face",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
-      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
-      "date": "2026-12-30",
-      "importance": 2,
-      "tags": [],
-      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
       "category": "model",
@@ -732,16 +742,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-    },
-    {
-      "category": "model",
-      "lab": "Anthropic",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "date": "2026-12-24",
-      "importance": 2,
-      "tags": [],
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     {
       "category": "model",

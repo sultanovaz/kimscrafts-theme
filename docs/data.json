@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:32:26.121Z",
+  "updated": "2027-01-02T06:01:24.086Z",
   "generator": "fetch-news.mjs",
   "counts": {
     "total": 120,
@@ -253,6 +253,16 @@
     }
   ],
   "items": [
+    {
+      "category": "benchmark",
+      "lab": "Anthropic",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "<p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your",
+      "date": "2027-01-01",
+      "importance": 4,
+      "tags": [],
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
     {
       "category": "research",
       "lab": "Microsoft",
@@ -1082,16 +1092,6 @@
       "importance": 2,
       "tags": [],
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-    },
-    {
-      "category": "model",
-      "lab": "AI",
-      "title": "datasette-import-from-url 0.1a1",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">t",
-      "date": "2026-12-18",
-      "importance": 3,
-      "tags": [],
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
     },
     {
       "category": "model",
